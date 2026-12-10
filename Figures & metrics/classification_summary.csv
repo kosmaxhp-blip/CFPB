@@ -1,9 +1,0 @@
-model,raw,split,n,accuracy,macro_f1
-Fine-tuned distilbert-base-uncased,transformer_distilbert-base-uncased,val,3738,0.8173,0.8134
-TF-IDF + linear model,tfidf_linear,val,3738,0.8101,0.8028
-LLM zero-shot + definitions,llm_zero_shot_defs,val,297,0.5926,0.5709
-LLM zero-shot,llm_zero_shot,val,297,0.5926,0.5263
-LLM few-shot,llm_few_shot,val,297,0.4848,0.4718
-Fine-tuned distilbert-base-uncased,transformer_distilbert-base-uncased,test,3739,0.8288,0.8262
-TF-IDF + linear model,tfidf_linear,test,3739,0.8128,0.8079
-LLM zero-shot + definitions,llm_zero_shot_defs,test,297,0.6162,0.6038
