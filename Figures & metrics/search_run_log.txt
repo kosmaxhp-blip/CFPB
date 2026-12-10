@@ -1,0 +1,5 @@
+866 distinct (query, complaint) pairs to judge
+  judged 200/866
+  judged 400/866
+  judged 600/866
+  judged 800/866
