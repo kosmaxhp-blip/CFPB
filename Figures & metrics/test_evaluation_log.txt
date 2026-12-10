@@ -1,0 +1,8 @@
+[tfidf_linear / test] accuracy=0.8128  macro-F1=0.8079  (n=3739)
+[transformer_distilbert-base-uncased / test] accuracy=0.8288  macro-F1=0.8262  (n=3739)
+  zero_shot_defs: 50/297
+  zero_shot_defs: 100/297
+  zero_shot_defs: 150/297
+  zero_shot_defs: 200/297
+  zero_shot_defs: 250/297
+[llm_zero_shot_defs / test] accuracy=0.6162  macro-F1=0.6038  (n=297)

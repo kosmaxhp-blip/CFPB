@@ -1,0 +1,19 @@
+  zero_shot: 50/297
+  zero_shot: 100/297
+  zero_shot: 150/297
+  zero_shot: 200/297
+  zero_shot: 250/297
+[llm_zero_shot / val] accuracy=0.5926  macro-F1=0.5263  (n=297)
+  zero_shot_defs: 50/297
+  zero_shot_defs: 100/297
+  zero_shot_defs: 150/297
+  zero_shot_defs: 200/297
+  zero_shot_defs: 250/297
+[llm_zero_shot_defs / val] accuracy=0.5926  macro-F1=0.5709  (n=297)
+  few_shot: 50/297
+  few_shot: 100/297
+  few_shot: 150/297
+  few_shot: 200/297
+  few_shot: 250/297
+[llm_few_shot / val] accuracy=0.4848  macro-F1=0.4718  (n=297)
+best prompt design on validation: zero_shot_defs
