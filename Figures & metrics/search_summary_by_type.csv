@@ -1,0 +1,13 @@
+type,engine,P@10,strictP@10,nDCG@10,MRR,labelP@10
+keyword,embedding,0.94,0.9,0.9292,1.0,0.86
+keyword,hybrid_a0.3,0.895,0.81,0.8402,0.925,0.865
+keyword,hybrid_a0.5,0.91,0.86,0.8789,0.95,0.865
+keyword,hybrid_a0.7,0.91,0.865,0.8952,0.975,0.87
+keyword,hybrid_rrf,0.9,0.86,0.8729,0.9417,0.875
+keyword,tfidf,0.855,0.715,0.7795,0.925,0.83
+natural,embedding,0.8,0.545,0.6904,0.925,0.72
+natural,hybrid_a0.3,0.64,0.405,0.5087,0.8292,0.63
+natural,hybrid_a0.5,0.735,0.505,0.6303,0.9167,0.71
+natural,hybrid_a0.7,0.79,0.535,0.6831,0.925,0.715
+natural,hybrid_rrf,0.79,0.525,0.6657,0.8917,0.69
+natural,tfidf,0.59,0.355,0.445,0.6792,0.58
