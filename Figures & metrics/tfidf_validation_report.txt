@@ -1,0 +1,20 @@
+Fitting 5 folds for each of 14 candidates, totalling 70 fits
+best settings: {'tfidf__ngram_range': '(1, 2)', 'tfidf__max_features': '100000', 'clf__class_weight': 'None', 'clf__C': '1', 'clf': 'LinearSVC()'}
+cross-validated macro-F1: 0.8061
+[tfidf_linear / val] accuracy=0.8101  macro-F1=0.8028  (n=3738)
+                                    precision    recall  f1-score   support
+
+       Checking or savings account      0.725     0.784     0.753       450
+       Credit card or prepaid card      0.774     0.753     0.764       450
+                  Credit reporting      0.807     0.827     0.817       450
+                   Debt collection      0.747     0.780     0.763       450
+Money transfer or virtual currency      0.808     0.802     0.805       450
+                          Mortgage      0.910     0.924     0.917       450
+    Payday, title or personal loan      0.747     0.570     0.647       249
+                      Student loan      0.937     0.925     0.931       400
+             Vehicle loan or lease      0.824     0.833     0.829       389
+
+                          accuracy                          0.810      3738
+                         macro avg      0.809     0.800     0.803      3738
+                      weighted avg      0.810     0.810     0.809      3738
+
