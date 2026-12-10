@@ -109,6 +109,4 @@ openpyxl
 - The 40 search queries were written by the team, and the hybrid weight was compared on the same queries used for reporting.
 - The judge is a small model; its reliability is limited by how well it agrees with human graders.
 
-## Data and license
 
-The data are published by the US Consumer Financial Protection Bureau and are not included in this repository. Add your own license for the code here.
