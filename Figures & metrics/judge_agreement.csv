@@ -1,0 +1,4 @@
+pair,n,exact_agreement,weighted_kappa,within_one_grade
+Benedek vs Maxim,50,0.68,0.615,1.0
+Benedek vs judge,50,0.58,0.458,0.92
+Maxim vs judge,50,0.52,0.398,0.94

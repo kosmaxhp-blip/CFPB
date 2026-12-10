@@ -1,0 +1,16 @@
+A,B,mean_diff_A_minus_B,ci95_low,ci95_high
+embedding,tfidf,0.1976,0.1418,0.2591
+embedding,hybrid_a0.3,0.1354,0.0853,0.1883
+embedding,hybrid_a0.5,0.0552,0.023,0.0882
+embedding,hybrid_a0.7,0.0207,0.0047,0.0378
+embedding,hybrid_rrf,0.0405,-0.0055,0.0836
+hybrid_a0.3,tfidf,0.0622,0.039,0.0861
+hybrid_a0.3,hybrid_a0.5,-0.0802,-0.1139,-0.048
+hybrid_a0.3,hybrid_a0.7,-0.1147,-0.1671,-0.0681
+hybrid_a0.3,hybrid_rrf,-0.0949,-0.1402,-0.0515
+hybrid_a0.5,tfidf,0.1424,0.1006,0.1856
+hybrid_a0.5,hybrid_a0.7,-0.0345,-0.061,-0.0099
+hybrid_a0.5,hybrid_rrf,-0.0147,-0.0463,0.0146
+hybrid_a0.7,tfidf,0.1769,0.1232,0.2325
+hybrid_a0.7,hybrid_rrf,0.0198,-0.0185,0.0568
+hybrid_rrf,tfidf,0.1571,0.1048,0.2103
