@@ -1,0 +1,9 @@
+metric,value
+complaints (raw),399046
+with narrative,239524
+share with narrative,0.6
+exact duplicate narratives,69997
+median words per narrative,110
+95th percentile words,502
+distinct product labels,14
+distinct issues,89

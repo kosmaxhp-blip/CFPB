@@ -1,0 +1,9 @@
+true class,predicted as,count
+Money transfer or virtual currency,Checking or savings account,61
+Checking or savings account,Money transfer or virtual currency,48
+Credit reporting,Debt collection,43
+Credit card or prepaid card,Checking or savings account,41
+Debt collection,Credit reporting,40
+Checking or savings account,Credit card or prepaid card,37
+"Payday, title or personal loan",Debt collection,23
+"Payday, title or personal loan",Vehicle loan or lease,23
