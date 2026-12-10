@@ -1,0 +1,3 @@
+duplicates removed: 69543 of 238012
+classes dropped (too small): ['Debt or credit management']
+{'train': 17445, 'val': 3738, 'test': 3739}

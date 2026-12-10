@@ -1,0 +1,9 @@
+Checking or savings account            bank, debit card, chime, account, overdraft, deposit, atm, branch
+Credit card or prepaid card            card, credit card, cards, synchrony, american express, discover, the card, amex
+Credit reporting                       equifax, experian, transunion, xxxx xxxx, inquiries, inquiry, items, my report
+Debt collection                        debt, collection, collections, court, collect, recovery, owe, apartment
+Money transfer or virtual currency     paypal, zelle, coinbase, cashapp, transfer, venmo, wire, app
+Mortgage                               mortgage, escrow, foreclosure, home, modification, property, heloc, my mortgage
+Payday, title or personal loan         loan, affirm, personal loan, of credit, borrowed, line of, upstart, sst
+Student loan                           mohela, student, nelnet, navient, loans, edfinancial, student loan, my loans
+Vehicle loan or lease                  vehicle, car, auto, auto loan, ally, dealership, westlake, finance
